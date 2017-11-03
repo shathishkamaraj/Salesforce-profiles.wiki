@@ -8,6 +8,19 @@ Profile:
        4. A profile can be assigned to single user at a time and Multiple users can be assigned to single profile.
 
 Types of Profiles in salesforce
+         a. Standard Profile
+         b. Custom Profile
+
+Standard Profile
+      By default salesforce provide below standard profile. It has ( Read only , Standard user, Contract user, Marketing Manager , Solution Manager and System Administrator).
+ Each of this standard one includes default permission set for all standard object available on the platform.
+
+Custom Profile
+   Custom profile is defined by us and can be created by us. Can be deleted if no user is added to it.
+Navigation --> Setup -> Administrator ->Manage Users --> Profile
+
+
+        
 
        
 
